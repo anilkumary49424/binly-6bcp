@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: binly
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python3 server.py
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: EMAILJS_PRIVATE_KEY
+        sync: false
+      - key: ADMIN_KEY
+        sync: false

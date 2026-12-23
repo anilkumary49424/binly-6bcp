@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Binly · Photo sorting</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>try{if(!sessionStorage.getItem("binly-intro")){sessionStorage.setItem("binly-intro","1");document.documentElement.className+=" intro"}}catch(e){}</script>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="hdr"></div>
+<main>
+<section class="alt"><div class="c" style="max-width:780px">
+<div class="center"><h1 style="font-size:clamp(1.9rem,4.5vw,2.8rem)">Sort your waste with a photo</h1><p class="sub">Take or choose a photo of your waste. Binly lists each item, its waste type and its bin colour. Your photo is sent to an online AI service for the full list.</p></div>
+<div class="card">
+<div class="pbtns"><button type="button" class="btn p" id="camb">Take a photo</button><label class="btn" for="gal">Choose a photo</label></div>
+<input class="sr" type="file" id="cam" accept="image/*" capture="environment">
+<input class="sr" type="file" id="gal" accept="image/*">
+<img id="pv" class="pv" alt="" hidden>
+<p id="st" class="small muted" role="status"></p>
+<div id="res"></div>
+</div>
+<p class="small muted" style="margin-top:14px">Binly uses AI to recognise waste. It can make mistakes, especially with dirty, hidden or unusual items. When it says “Not sure”, check with your collector.</p>
+</div></section>
+</main>
+<div id="ftr"></div>
+<script src="js/email-config.js"></script>
+<script src="js/common.js"></script>
+<script src="js/photo.js"></script>
+<script>start(photoInit);</script>
+</body>
+</html>

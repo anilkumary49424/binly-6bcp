@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Binly · Local contacts</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&display=swap" rel="stylesheet">
+<script>try{if(!sessionStorage.getItem("binly-intro")){sessionStorage.setItem("binly-intro","1");document.documentElement.className+=" intro"}}catch(e){}</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="hdr"></div>
+<main>
+<section class="alt"><div class="c" style="max-width:860px">
+<div class="center"><h1 style="font-size:clamp(1.9rem,4.5vw,2.8rem)">Local contacts</h1><p class="sub">Who to call about waste in your area.</p></div>
+
+<div class="card mb">
+<h3 style="margin-top:0">City helplines</h3>
+<div class="kv">
+<div><span class="muted small">GHMC helpline</span><b><a href="tel:04021111111">040-21111111</a></b></div>
+<div><span class="muted small">GHMC Commissioner’s office</span><b><a href="tel:04023224564">040-23224564</a></b></div>
+</div>
+<p class="small muted" style="margin:12px 0 0">Numbers are from the official GHMC contacts page and can change, so check them from time to time.</p>
+</div>
+
+<div class="card">
+<h3 style="margin-top:0">Who looks after your area</h3>
+<label for="ctq">Area or ward</label>
+<input id="ctq" placeholder="For example: ward 102 or Rahmath Nagar" autocomplete="off">
+<div id="ctres" style="margin-top:12px"></div>
+</div>
+</div></section>
+</main>
+<div id="ftr"></div>
+<script src="js/email-config.js"></script>
+<script src="js/common.js"></script>
+<script src="js/contacts.js"></script>
+<script>start(ctInit);</script>
+</body>
+</html>

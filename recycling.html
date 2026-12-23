@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Binly · Recycling points</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600;700&display=swap" rel="stylesheet">
+<script>try{if(!sessionStorage.getItem("binly-intro")){sessionStorage.setItem("binly-intro","1");document.documentElement.className+=" intro"}}catch(e){}</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="hdr"></div>
+<main>
+<section class="alt"><div class="c" style="max-width:860px">
+<div class="center"><h1 style="font-size:clamp(1.9rem,4.5vw,2.8rem)">Recycling points</h1><p class="sub">Pick your waste type and see nearby places on Google Maps.</p></div>
+<div class="card">
+<label>What waste do you have?</label>
+<div class="chips" id="wt" role="group"></div>
+<div id="rpf" style="margin-top:14px"></div>
+<p class="small muted">Leave the address empty to use your device location in Google Maps.</p>
+<label for="rad">Search distance</label>
+<select id="rad"><option value="5000">5 km</option><option value="10000" selected>10 km</option><option value="25000">25 km</option></select>
+<button type="button" class="btn p" id="gm" style="margin-top:18px">Find on Google Maps</button>
+<p id="wnote" class="small muted" role="status"></p>
+<h3 style="margin-top:30px">Nearby places from OpenStreetMap and Binly</h3>
+<p id="rst" class="small muted" role="status">Choose where you are to see places near you.</p>
+<div id="rmap" hidden></div>
+<div id="rlist"></div>
+</div>
+<p class="small muted" style="margin-top:14px">Places come from OpenStreetMap and from points added by city teams on Binly. Maps can be incomplete, so call or check before you travel.</p>
+</div></section>
+</main>
+<div id="ftr"></div>
+<script src="js/email-config.js"></script>
+<script src="js/common.js"></script>
+<script src="js/places.js"></script>
+<script src="js/recycling.js"></script>
+<script>start(recInit);</script>
+</body>
+</html>
